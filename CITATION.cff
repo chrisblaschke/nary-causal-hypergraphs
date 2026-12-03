@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this release hub or open-barriers compendium, please cite it as below."
+title: "Higher-order causal hypergraphs, cut certificates, and signed cancellation"
+type: software
+authors:
+  - family-names: Blaschke
+    given-names: Chris
+    affiliation: Ax0s
+date-released: "2026-12-03"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/chrisblaschke/nary-causal-hypergraphs"
+url: "https://github.com/chrisblaschke/nary-causal-hypergraphs"
+keywords:
+  - causal inference
+  - hypergraphs
+  - cut queries
+  - submodular minimization
+  - factorial experiments

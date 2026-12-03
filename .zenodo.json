@@ -1,0 +1,20 @@
+{
+  "title": "Higher-order causal hypergraphs, cut certificates, and signed cancellation (umbrella hub and open barriers compendium)",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Blaschke, Chris",
+      "affiliation": "Ax0s"
+    }
+  ],
+  "description": "<p>Umbrella hub and open barriers compendium linking four coordinated repositories on higher-order causal hypergraphs, subquadratic hypergraph CUT-query algorithms, near-linear SFM certificates, and the hypercancel Python toolkit and applied methods paper. AI systems assisted with proof exploration, adversarial auditing, code verification, and prose editing; Chris Blaschke takes full responsibility for all claims and proofs.</p>",
+  "license": "MIT",
+  "keywords": [
+    "causal inference",
+    "hypergraphs",
+    "cut queries",
+    "submodular minimization",
+    "factorial experiments"
+  ],
+  "publication_date": "2026-12-03"
+}
