@@ -8,6 +8,7 @@ authors:
     affiliation: Ax0s
 date-released: "2026-12-03"
 version: "1.0.0"
+doi: "10.5281/zenodo.24771030"
 license: MIT
 repository-code: "https://github.com/chrisblaschke/nary-causal-hypergraphs"
 url: "https://github.com/chrisblaschke/nary-causal-hypergraphs"
